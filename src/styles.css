@@ -203,3 +203,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Hallmark polish (11/12/2026): foco visível, estados de clique/desativado, overflow-x, contraste do menu */
+html, body { overflow-x: clip; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.booking-form input:focus-visible { outline-offset: 2px; }
+.button:active { transform: translateY(0) scale(.98); }
+.button:disabled, .button[aria-disabled="true"] { opacity: .5; cursor: not-allowed; transform: none; }
+.button-light { white-space: nowrap; }
+.nav-link { text-shadow: 0 1px 10px rgb(0 0 0 / .6); }

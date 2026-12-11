@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { FormEvent, useState } from "react";
 import {
   ArrowUpRight,
-  Clock3,
   Instagram,
   MapPin,
   Menu,
@@ -209,7 +208,7 @@ function Index() {
         </picture>
         <div className="hero-content">
           <img src={logo} alt="Kihon Hair Studio" className="hero-logo" />
-          <h1>Kihon Hair – O Salão de Beleza do Morumbi</h1>
+          <h1>Kihon Hair, salão de beleza no Morumbi</h1>
           <p>O seu cabelo em boas mãos !</p>
           <a className="button button-whatsapp button-pill" href={`${whatsappUrl}&text=${encodeURIComponent("Olá! Gostaria de agendar um horário.")}`} target="_blank" rel="noreferrer">
             Fale conosco no WhatsApp <WhatsAppIcon className="size-4" />
@@ -227,7 +226,7 @@ function Index() {
 
       <section id="servicos" className="section-shell services-section">
         <div className="mx-auto max-w-7xl px-5 lg:px-10">
-          <h2 className="services-title">Nossos serviços:</h2>
+          <h2 className="services-title">Nossos serviços</h2>
 
           <div className="services-grid">
             {services.map((service, index) => (
@@ -250,7 +249,6 @@ function Index() {
         <div className="mx-auto max-w-7xl px-5 lg:px-10">
           <div className="section-heading">
             <div>
-              <span className="eyebrow">A experiência Kihon</span>
               <h2>Por que escolher<br />o Kihon Hair?</h2>
             </div>
             <p>Do primeiro contato ao resultado final, cada detalhe foi pensado para que você se sinta bem cuidada.</p>
@@ -276,11 +274,10 @@ function Index() {
             <img src={horario} alt="Atendimento Kihon Hair" loading="lazy" />
           </div>
           <div className="hours-copy">
-            <span className="eyebrow eyebrow-light"><Clock3 className="size-4" /> Horário de funcionamento</span>
-            <h2>Seu momento<br />de cuidado.</h2>
+            <h2>Horário de funcionamento</h2>
             <div className="hours-list">
-              <div><span>Terça a sexta</span><strong>09h — 19h</strong></div>
-              <div><span>Sábado</span><strong>09h — 18h</strong></div>
+              <div><span>Terça a sexta</span><strong>09h às 19h</strong></div>
+              <div><span>Sábado</span><strong>09h às 18h</strong></div>
               <div><span>Domingo e segunda</span><strong>Fechado</strong></div>
             </div>
             <a className="button button-light mt-8" href={`${whatsappUrl}&text=${encodeURIComponent("Olá! Gostaria de consultar um horário disponível.")}`} target="_blank" rel="noreferrer" onClick={trackWhatsappClick}>
@@ -293,9 +290,8 @@ function Index() {
       <section id="localizacao" className="location-section">
         <div className="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-[0.8fr_1.2fr] lg:px-10">
           <div>
-            <span className="eyebrow"><MapPin className="size-4" /> Onde estamos</span>
             <h2>Como chegar<br />até nós</h2>
-            <p className="mt-6 max-w-sm text-muted-foreground">Avenida Jorge João Saad, 305<br />Vila Progredior — Morumbi<br />São Paulo — SP</p>
+            <p className="mt-6 max-w-sm text-muted-foreground">Avenida Jorge João Saad, 305<br />Vila Progredior, Morumbi<br />São Paulo, SP</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a className="button button-primary" href="https://www.google.com/maps/search/?api=1&query=Avenida+Jorge+Joao+Saad+305+Sao+Paulo" target="_blank" rel="noreferrer">Abrir no mapa <ArrowUpRight className="size-4" /></a>
               <a className="button button-outline" href="tel:+551123660490"><Phone className="size-4" /> (11) 2366-0490</a>
@@ -312,7 +308,6 @@ function Index() {
       <section id="agendamento" className="booking-section">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2 lg:px-10">
           <div className="booking-intro">
-            <span className="eyebrow eyebrow-light">Vamos conversar</span>
             <h2>Agende seu<br />horário</h2>
             <p>Preencha seus dados e fale com uma de nossas recepcionistas pelo WhatsApp.</p>
           </div>
