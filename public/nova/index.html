@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://lp.kihonhair.com.br/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kihon Hair Studio | Salão de Beleza no Morumbi</title>
+<meta name="description" content="Kihon Hair Studio no Morumbi: cortes, mechas, massagem, manicure e atendimento especializado. Agende seu horário pelo WhatsApp.">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MZ9NV5T');</script>
+<script>
+(function() {
+  var ua = navigator.userAgent.toLowerCase();
+  // Robôs não registram visita nem têm links trocados
+  var bots = ['bot', 'crawl', 'spider', 'slurp', 'headless', 'lighthouse', 'preview', 'facebookexternalhit', 'whatsapp/', 'curl', 'python', 'wget'];
+  for (var i = 0; i < bots.length; i++) { if (ua.indexOf(bots[i]) > -1) return; }
+
+  var base = 'https://api-claraia.claraia.com/tracking/redirect?company_id=c37a2390-a9db-4451-ad99-1d92086ab794&config_id=987d9192-b9fc-4a9f-bccb-7de95ab0d677&code_pattern=%5BSENHA+xxxx%5D&phone=551123660490';
+  var shared = new URLSearchParams(window.location.search);
+  shared.set('landing_page_url', window.location.href);
+  shared.set('referrer_url', document.referrer || '');
+  shared.set('device', /mobile|android|iphone|ipod/.test(ua) ? 'mobile' : /tablet|ipad/.test(ua) ? 'tablet' : 'desktop');
+
+  try {
+    fetch('https://api-claraia.claraia.com/tracking/register-pageview', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        company_id: 'c37a2390-a9db-4451-ad99-1d92086ab794',
+        pagina: window.location.href,
+        referrer_url: document.referrer,
+        utm_source: shared.get('utm_source'),
+        utm_medium: shared.get('utm_medium'),
+        utm_campaign: shared.get('utm_campaign'),
+        utm_content: shared.get('utm_content'),
+        utm_term: shared.get('utm_term'),
+        gclid: shared.get('gclid'),
+        fbclid: shared.get('fbclid'),
+        gad_campaignid: shared.get('gad_campaignid'),
+        user_agent: navigator.userAgent
+      }),
+      keepalive: true
+    }).catch(function() {});
+  } catch (e) {}
+
+  function buildLink(a) {
+    var p = new URLSearchParams(shared.toString());
+    var txt = (a.innerText || a.textContent || '').trim() || a.getAttribute('aria-label') || '';
+    if (txt) p.set('button_text', txt);
+    return base + '&' + p.toString();
+  }
+
+  // Só os botões de WhatsApp: os que apontam para #whatsapp e links diretos de WhatsApp.
+  // Outros links da página (créditos de foto, etc.) ficam como estão.
+  function ehWhatsApp(href) {
+    if (href === '#whatsapp') return true;
+    try {
+      var u = new URL(href, window.location.href);
+      return u.protocol === 'whatsapp:' || u.hostname === 'wa.me' ||
+             u.hostname === 'api.whatsapp.com' || u.hostname === 'web.whatsapp.com';
+    } catch (e) { return false; }
+  }
+
+  function replaceLinks() {
+    document.querySelectorAll('a[href]').forEach(function(a) {
+      if (a.dataset.kihonTrk) return;
+      if (!ehWhatsApp(a.getAttribute('href') || '')) return;
+      a.dataset.kihonTrk = '1';
+      a.href = buildLink(a);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', replaceLinks);
+
+  var observer = new MutationObserver(replaceLinks);
+  observer.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Hallmark v2.0.0 | direction: luxury, warm brand brown on cream | critique: v1 was a stack of equal photo cards; v2 leads with one portrait hero, a gallery of the real salon, and services as one quiet list */
+:root{
+  --brown:#5D3323; --brown-deep:#2B1810; --nude:#CDB09B; --sand:#E8DAC9; --cream:#F8F2EA; --paper:#FFFFFF;
+  --ink:#2B1810; --ink-soft:#6B5448; --line:#E3D5C5; --wa:#1F7A4D; --wa-ink:#FFFFFF;
+  --font-head:"Cormorant Garamond",Georgia,serif; --font-body:"Montserrat",system-ui,sans-serif;
+  --max:1180px; --wa-hover:#18633d; --nav:#F3E8DC; --soft:#EADBCB; --shade:rgb(43 24 16/.78); --shadow-text:rgb(0 0 0/.6); --shadow-box:rgb(0 0 0/.3); --white:#FFFFFF; --r:14px;
+}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:var(--font-body);color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{text-wrap:balance;font-family:var(--font-head);font-weight:600;line-height:1.05;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(2.1rem,4vw,3.2rem);color:var(--brown)}
+h3{font-size:1.45rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 .95rem var(--font-body);text-decoration:none;border:0;cursor:pointer;padding:15px 26px;border-radius:999px;background:var(--wa);color:var(--wa-ink);white-space:nowrap;transition:transform .2s ease,background-color .2s ease}
+.btn:hover{background:var(--wa-hover);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-line{background:transparent;color:var(--brown);box-shadow:inset 0 0 0 1.5px var(--brown);padding:11px 20px}
+.btn-line:hover{background:var(--brown);color:var(--paper)}
+/* header */
+header{position:absolute;inset:0 0 auto 0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+header img{height:64px;width:auto}
+nav{display:flex;gap:30px;align-items:center}
+nav a{color:var(--nav);text-decoration:none;font-size:.92rem;text-shadow:0 1px 10px var(--shadow-text)}
+nav a:hover{color:var(--paper)}
+/* hero */
+.hero{position:relative;background:var(--brown-deep);color:var(--paper);min-height:min(100svh,780px);display:flex;align-items:center;overflow:hidden}
+.hero picture,.hero img.bg{position:absolute;top:0;right:0;width:64%;height:100%;object-fit:cover;object-position:80% 20%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--brown-deep) 0%,var(--brown-deep) 34%,rgb(43 24 16/0) 62%)}
+.hero .wrap{width:100%;position:relative;z-index:2;padding-top:84px;padding-bottom:56px}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.6rem);max-width:10ch;color:var(--paper)}
+.hero p{font-size:1.2rem;color:var(--soft);margin:22px 0 32px;max-width:30ch}
+.hero .note{font-size:.9rem;color:var(--nude);margin-top:18px}
+/* salon */
+.salon{padding:104px 0 88px}
+.salon-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:48px}
+.salon-head p{color:var(--ink-soft);max-width:44ch}
+.gallery{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:260px 260px;gap:16px}
+.gallery figure{position:relative;border-radius:var(--r);overflow:hidden;background:var(--sand)}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figure:first-child{grid-row:span 2}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;color:var(--paper);background:linear-gradient(0deg,var(--shade),rgb(43 24 16/0));font-size:.95rem}
+.gallery figcaption b{display:block;font:600 1.35rem var(--font-head)}
+/* services */
+.services{background:var(--paper);padding:96px 0}
+.services h2{margin-bottom:12px}
+.services .lead{color:var(--ink-soft);margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px}
+.card{display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--sand);margin-bottom:16px}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.03)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:2px 0 14px}
+.card .btn{margin-top:auto;align-self:flex-start}
+/* visit */
+.visit{padding:96px 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.panel{background:var(--paper);border-radius:var(--r);padding:40px;border:1px solid var(--line)}
+.panel h2{font-size:2.3rem;margin-bottom:22px}
+dl{display:grid;grid-template-columns:1fr auto;gap:12px 20px;margin-bottom:26px}
+dt{color:var(--ink-soft)} dd{font-weight:600}
+address{font-style:normal;font-size:1.1rem;margin-bottom:8px}
+.tel{display:block;color:var(--brown);font-weight:600;text-decoration:none;margin:12px 0 24px}
+.photo{border-radius:var(--r);overflow:hidden;min-height:340px}
+.photo img{width:100%;height:100%;object-fit:cover}
+/* form */
+.book{background:var(--brown);color:var(--paper);padding:88px 0}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.book h2{color:var(--paper)}
+.book p{color:var(--soft);margin-top:14px;max-width:38ch}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:.92rem;color:var(--soft)}
+input{font:inherit;padding:15px 16px;border-radius:10px;border:1.5px solid transparent;background:var(--cream);color:var(--ink)}
+input:focus-visible{outline:3px solid var(--nude);outline-offset:2px}
+footer{background:var(--brown-deep);color:var(--nude);padding:28px 0;font-size:.9rem}
+.float{position:fixed;right:18px;bottom:18px;z-index:9;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 20px var(--shadow-box)}
+.float svg{width:30px;height:30px;fill:var(--white)}
+@media(max-width:900px){
+  nav a:not(.btn){display:none}
+  .salon-head,.visit .wrap,.book .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
+  .gallery{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:240px 180px 180px}
+  .gallery figure:first-child{grid-column:span 2;grid-row:auto}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+  .hero::after{background:linear-gradient(0deg,var(--brown-deep) 38%,rgb(43 24 16/0) 70%)}
+  .hero{align-items:flex-end;min-height:min(100svh,820px)}
+  .hero picture{width:100%;height:62%}
+  .hero img.bg{width:100%;height:100%;object-position:50% 10%}
+  .panel{padding:28px}
+  .card .btn{white-space:normal;width:100%;padding:12px 10px;font-size:.84rem;line-height:1.25;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MZ9NV5T"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header><div class="wrap">
+  <a href="#topo" aria-label="Kihon Hair Studio"><img src="/nova/img/logo.png" alt="Kihon Hair Studio"></a>
+  <nav>
+    <a href="#servicos">Serviços</a><a href="#salao">O salão</a><a href="#visita">Horários e endereço</a>
+    <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar um horário." data-track="1">Agendar</a>
+  </nav>
+</div></header>
+
+<main id="topo">
+<section class="hero">
+  <picture><source media="(max-width:900px)" srcset="/nova/img/hero-mobile.webp"><img class="bg" src="/nova/img/hero-desktop.webp" alt="" fetchpriority="high"></picture>
+  <div class="wrap">
+    <h1>Kihon Hair, salão de beleza no Morumbi</h1>
+    <p>O seu cabelo em boas mãos.</p>
+    <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar um horário." data-track="1">Fale conosco no WhatsApp</a>
+    <div class="note">Terça a sexta, 09h às 19h. Sábado, 09h às 18h.</div>
+  </div>
+</section>
+
+<section class="salon" id="salao"><div class="wrap">
+  <div class="salon-head">
+    <h2>Por que escolher o Kihon Hair?</h2>
+    <p>Do primeiro contato ao resultado final, cada detalhe foi pensado para que você se sinta bem cuidada.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="/nova/img/faixa-2.webp" alt="Salão Kihon Hair com bancadas e espelhos" loading="lazy"><figcaption><b>Ambiente</b>Confortável e acolhedor</figcaption></figure>
+    <figure><img src="/nova/img/faixa-3.webp" alt="Profissional atendendo no salão" loading="lazy"><figcaption><b>Profissionais</b>Experiência e cuidado</figcaption></figure>
+    <figure><img src="/nova/img/faixa-4.webp" alt="Bancadas do salão Kihon Hair" loading="lazy"><figcaption><b>Atendimento</b>Próximo e personalizado</figcaption></figure>
+    <figure style="grid-column:span 2"><img src="/nova/img/faixa-1.webp" alt="Espaço de massagem e cadeiras do salão" loading="lazy" style="object-position:50% 60%"><figcaption><b>Produtos</b>Seleção de alta qualidade</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="services" id="servicos"><div class="wrap">
+  <h2>Nossos serviços</h2>
+  <p class="lead">Escolha o que você precisa e fale com a recepção.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="visit" id="visita"><div class="wrap">
+  <div class="panel">
+    <h2>Horário de funcionamento</h2>
+    <dl><dt>Terça a sexta</dt><dd>09h às 19h</dd><dt>Sábado</dt><dd>09h às 18h</dd><dt>Domingo e segunda</dt><dd>Fechado</dd></dl>
+    <address>Avenida Jorge João Saad, 305<br>Vila Progredior, Morumbi<br>São Paulo, SP</address>
+    <a class="tel" href="tel:+551123660490">(11) 2366-0490</a>
+    <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Avenida+Jorge+Joao+Saad+305+Sao+Paulo" target="_blank" rel="noreferrer">Abrir no mapa</a>
+  </div>
+  <div class="photo"><img src="/nova/img/faixa-4.webp" alt="Salão Kihon Hair por dentro" loading="lazy" style="object-position:30% 50%"></div>
+</div></section>
+
+<section class="book"><div class="wrap">
+  <div><h2>Agende seu horário</h2><p>Preencha seus dados e fale com uma de nossas recepcionistas pelo WhatsApp.</p></div>
+  <form id="f">
+    <label>Nome<input name="name" required autocomplete="name"></label>
+    <label>Telefone<input name="phone" required type="tel" autocomplete="tel"></label>
+    <button class="btn" type="submit">Entrar em contato</button>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Kihon Hair Studio. Todos os direitos reservados.</div></footer>
+
+<a class="float wa" href="#" data-msg="Olá! Gostaria de agendar um horário." data-track="1" aria-label="Fale com o Kihon Hair no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.300 2.400 1.500.3.1.5.1.6-.1l.9-1.100c.2-.3.4-.2.6-.1l1.900.9c.3.1.500.2.500.3.1.1.1.7-.1 1.300Z"/></svg></a>
+
+<script>
+const BASE="https://api-claraia.claraia.com/tracking/redirect?company_id=c37a2390-a9db-4451-ad99-1d92086ab794&config_id=987d9192-b9fc-4a9f-bccb-7de95ab0d677&code_pattern=%5BSENHA+xxxx%5D&phone=551123660490";
+const DIRECT="https://api.whatsapp.com/send?phone=551123660490";
+const PIXEL="364216980927462";
+function tracked(msg,btn){
+  try{
+    const p=new URLSearchParams(location.search);
+    p.set("landing_page_url",location.href);p.set("referrer_url",document.referrer||"");
+    const ua=navigator.userAgent.toLowerCase();
+    p.set("device",/bot|crawl|spider/.test(ua)?"bot":/mobile|android|iphone|ipod/.test(ua)?"mobile":/tablet|ipad/.test(ua)?"tablet":"desktop");
+    p.set("button_text",btn);p.set("custom_message",msg);
+    return BASE+"&"+p.toString();
+  }catch(e){return DIRECT+"&text="+encodeURIComponent(msg)}
+}
+function pixel(){try{window.fbq&&window.fbq("trackSingleCustom",PIXEL,"Lead_ClicouWpp")}catch(e){}}
+const services=[
+ ["Cortes","Cacheado, oriental e curto","cortes"],["Mechas / Reflexo","Cor, brilho e personalidade","mechas"],
+ ["Massagem","Uma pausa para corpo e mente","massagem"],["Corte Masculino","Precisão e estilo","masculino"],
+ ["Corte Infantil","Cuidado leve e acolhedor","infantil"],["Manicure","Beleza em cada detalhe","manicure"],
+ ["Depilação","Masculina e feminina","depilacao"],["Esmaltação em gel e alongamento","Unhas bonitas e duradouras","esmaltacao-alongamento"]];
+document.getElementById("grid").innerHTML=services.map(s=>`<article class="card"><div class="ph"><img src="/nova/img/${s[2]}.webp" alt="${s[0]}" loading="lazy"></div><h3>${s[0]}</h3><p>${s[1]}</p><a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar: ${s[0]}." data-track="1">Fale conosco no WhatsApp</a></article>`).join("");
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a.wa");if(!a)return;e.preventDefault();pixel();
+  window.open(tracked(a.dataset.msg,a.textContent.trim()||"Botão WhatsApp"),"_blank","noopener,noreferrer");
+});
+document.getElementById("f").addEventListener("submit",e=>{
+  e.preventDefault();const d=new FormData(e.target);
+  const m=`Olá, meu nome é ${d.get("name")}. Gostaria de agendar um horário. Meu telefone é ${d.get("phone")}.`;
+  window.open(tracked(m,"Formulário de contato"),"_blank","noopener,noreferrer");
+});
+</script>
+</body></html>
